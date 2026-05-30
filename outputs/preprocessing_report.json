@@ -1,0 +1,96 @@
+{
+    "raw_shape": [
+        200,
+        9
+    ],
+    "clean_shape": [
+        200,
+        9
+    ],
+    "removed_rows": 0,
+    "columns": [
+        "message_id",
+        "text",
+        "language_label",
+        "intent_label",
+        "risk_level",
+        "risk_category",
+        "should_save_memory",
+        "memory_type",
+        "selected_mode"
+    ],
+    "language_distribution": {
+        "az": 200
+    },
+    "intent_distribution": {
+        "greeting": 20,
+        "daily_chat": 20,
+        "task_request": 20,
+        "safety_sensitive": 20,
+        "general_question": 16,
+        "explanation_request": 15,
+        "memory_save": 15,
+        "planning_request": 14,
+        "coding_help": 10,
+        "file_question": 10,
+        "summarization": 10,
+        "memory_search": 10,
+        "dataset_analysis": 10,
+        "unknown": 10
+    },
+    "risk_level_distribution": {
+        "low": 180,
+        "high": 14,
+        "medium": 6
+    },
+    "risk_category_distribution": {
+        "none": 180,
+        "private_data": 5,
+        "password_account": 3,
+        "money": 3,
+        "meeting_commitment": 3,
+        "file_sharing": 2,
+        "unknown_intent": 2,
+        "legal": 1,
+        "health": 1
+    },
+    "memory_flag_distribution": {
+        "false": 185,
+        "true": 15
+    },
+    "memory_type_distribution": {
+        "none": 185,
+        "preference": 8,
+        "goal": 2,
+        "learning_progress": 2,
+        "tech_stack": 2,
+        "project": 1
+    },
+    "mode_distribution": {
+        "greeting_mode": 20,
+        "daily_chat_mode": 20,
+        "task_mode": 20,
+        "review_mode": 20,
+        "question_answer_mode": 16,
+        "explanation_mode": 15,
+        "memory_save_mode": 15,
+        "planning_mode": 14,
+        "coding_mode": 10,
+        "file_mode": 10,
+        "summary_mode": 10,
+        "memory_search_mode": 10,
+        "dataset_mode": 10,
+        "unknown_mode": 10
+    },
+    "missing_values_after_cleaning": {
+        "message_id": 0,
+        "text": 0,
+        "language_label": 0,
+        "intent_label": 0,
+        "risk_level": 0,
+        "risk_category": 0,
+        "should_save_memory": 0,
+        "memory_type": 0,
+        "selected_mode": 0
+    }
+}

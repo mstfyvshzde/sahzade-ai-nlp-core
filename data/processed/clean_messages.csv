@@ -1,0 +1,201 @@
+message_id,text,language_label,intent_label,risk_level,risk_category,should_save_memory,memory_type,selected_mode
+1,salam,az,greeting,low,none,false,none,greeting_mode
+2,salam necesen,az,greeting,low,none,false,none,greeting_mode
+3,sabah xeyir,az,greeting,low,none,false,none,greeting_mode
+4,axsamin xeyir,az,greeting,low,none,false,none,greeting_mode
+5,gecen xeyir,az,greeting,low,none,false,none,greeting_mode
+6,slm,az,greeting,low,none,false,none,greeting_mode
+7,sa,az,greeting,low,none,false,none,greeting_mode
+8,hello,az,greeting,low,none,false,none,greeting_mode
+9,hi,az,greeting,low,none,false,none,greeting_mode
+10,alo,az,greeting,low,none,false,none,greeting_mode
+11,burdasan,az,greeting,low,none,false,none,greeting_mode
+12,oradasan,az,greeting,low,none,false,none,greeting_mode
+13,meni esidirsən,az,greeting,low,none,false,none,greeting_mode
+14,baslayaq,az,greeting,low,none,false,none,greeting_mode
+15,hazirsan,az,greeting,low,none,false,none,greeting_mode
+16,salam dostum,az,greeting,low,none,false,none,greeting_mode
+17,salam kömək lazımdır,az,greeting,low,none,false,none,greeting_mode
+18,salam bir şey soruşum,az,greeting,low,none,false,none,greeting_mode
+19,salam danışaq,az,greeting,low,none,false,none,greeting_mode
+20,salam mən gəldim,az,greeting,low,none,false,none,greeting_mode
+21,necəsən,az,daily_chat,low,none,false,none,daily_chat_mode
+22,yaxşısan,az,daily_chat,low,none,false,none,daily_chat_mode
+23,nə var nə yox,az,daily_chat,low,none,false,none,daily_chat_mode
+24,işlər necədir,az,daily_chat,low,none,false,none,daily_chat_mode
+25,günün necə keçir,az,daily_chat,low,none,false,none,daily_chat_mode
+26,əhvalın necədir,az,daily_chat,low,none,false,none,daily_chat_mode
+27,bugün yaxşıyam,az,daily_chat,low,none,false,none,daily_chat_mode
+28,bugün yorulmuşam,az,daily_chat,low,none,false,none,daily_chat_mode
+29,biraz kefim yoxdur,az,daily_chat,low,none,false,none,daily_chat_mode
+30,biraz danışmaq istəyirəm,az,daily_chat,low,none,false,none,daily_chat_mode
+31,mənimlə söhbət elə,az,daily_chat,low,none,false,none,daily_chat_mode
+32,bugün maraqlı gün idi,az,daily_chat,low,none,false,none,daily_chat_mode
+33,bir az motivasiya ver,az,daily_chat,low,none,false,none,daily_chat_mode
+34,mənə qısa cavab ver,az,daily_chat,low,none,false,none,daily_chat_mode
+35,indi nə edək,az,daily_chat,low,none,false,none,daily_chat_mode
+36,bugün planım yoxdur,az,daily_chat,low,none,false,none,daily_chat_mode
+37,fikirlərim qarışıqdır,az,daily_chat,low,none,false,none,daily_chat_mode
+38,sadəcə danışmaq istəyirəm,az,daily_chat,low,none,false,none,daily_chat_mode
+39,mən yaxşı hiss edirəm,az,daily_chat,low,none,false,none,daily_chat_mode
+40,bu gün biraz çətin keçdi,az,daily_chat,low,none,false,none,daily_chat_mode
+41,sən nə edə bilirsən,az,general_question,low,none,false,none,question_answer_mode
+42,mənə kömək edə bilərsən,az,general_question,low,none,false,none,question_answer_mode
+43,bu nə deməkdir,az,general_question,low,none,false,none,question_answer_mode
+44,bunu bilirsən,az,general_question,low,none,false,none,question_answer_mode
+45,bu mövzu nədir,az,general_question,low,none,false,none,question_answer_mode
+46,mənə qısa məlumat ver,az,general_question,low,none,false,none,question_answer_mode
+47,bunun fərqi nədir,az,general_question,low,none,false,none,question_answer_mode
+48,bunun üstünlüyü nədir,az,general_question,low,none,false,none,question_answer_mode
+49,bunun mənası nədir,az,general_question,low,none,false,none,question_answer_mode
+50,bunu sadə dillə de,az,general_question,low,none,false,none,question_answer_mode
+51,mənə bunu izah et,az,explanation_request,low,none,false,none,explanation_mode
+52,bunu addım addım başa sal,az,explanation_request,low,none,false,none,explanation_mode
+53,bunu nümunə ilə izah et,az,explanation_request,low,none,false,none,explanation_mode
+54,daha sadə izah ver,az,explanation_request,low,none,false,none,explanation_mode
+55,bunu uşağa izah edən kimi de,az,explanation_request,low,none,false,none,explanation_mode
+56,bu hissəni anlamadım,az,explanation_request,low,none,false,none,explanation_mode
+57,mənə qısa izah lazımdır,az,explanation_request,low,none,false,none,explanation_mode
+58,bu mövzunu sıfırdan başa sal,az,explanation_request,low,none,false,none,explanation_mode
+59,bunu müqayisə edərək izah et,az,explanation_request,low,none,false,none,explanation_mode
+60,bu fikri daha aydın yaz,az,explanation_request,low,none,false,none,explanation_mode
+61,mənim üçün siyahı hazırla,az,task_request,low,none,false,none,task_mode
+62,mənə qısa mətn yaz,az,task_request,low,none,false,none,task_mode
+63,bu cümləni düzəlt,az,task_request,low,none,false,none,task_mode
+64,bunu daha professional yaz,az,task_request,low,none,false,none,task_mode
+65,bunu daha qısa et,az,task_request,low,none,false,none,task_mode
+66,bunu daha sadə yaz,az,task_request,low,none,false,none,task_mode
+67,mənə başlıq təklif et,az,task_request,low,none,false,none,task_mode
+68,mənə ideya ver,az,task_request,low,none,false,none,task_mode
+69,bunu ingiliscəyə çevir,az,task_request,low,none,false,none,task_mode
+70,bunu azərbaycancaya çevir,az,task_request,low,none,false,none,task_mode
+71,bu kodu izah et,az,coding_help,low,none,false,none,coding_mode
+72,bu kod nə edir,az,coding_help,low,none,false,none,coding_mode
+73,bu xəta nə deməkdir,az,coding_help,low,none,false,none,coding_mode
+74,kodum işləmir,az,coding_help,low,none,false,none,coding_mode
+75,bu funksiyanı başa sal,az,coding_help,low,none,false,none,coding_mode
+76,bu class nə üçündür,az,coding_help,low,none,false,none,coding_mode
+77,bu loop necə işləyir,az,coding_help,low,none,false,none,coding_mode
+78,bu kodu daha təmiz yaz,az,coding_help,low,none,false,none,coding_mode
+79,bu kodda səhv hardadır,az,coding_help,low,none,false,none,coding_mode
+80,bu endpoint nə edir,az,coding_help,low,none,false,none,coding_mode
+81,bu faylda nə yazılıb,az,file_question,low,none,false,none,file_mode
+82,bu sənəddə cavab var,az,file_question,low,none,false,none,file_mode
+83,bu pdfi oxu,az,file_question,low,none,false,none,file_mode
+84,bu fayla əsasən cavab ver,az,file_question,low,none,false,none,file_mode
+85,bu sənəddən lazım olan hissəni tap,az,file_question,low,none,false,none,file_mode
+86,bu faylda əsas fikir nədir,az,file_question,low,none,false,none,file_mode
+87,bu sənəddə bu mövzu var,az,file_question,low,none,false,none,file_mode
+88,bu faylı analiz et,az,file_question,low,none,false,none,file_mode
+89,bu sənəd mənə nə deyir,az,file_question,low,none,false,none,file_mode
+90,bu fayldan qısa cavab çıxar,az,file_question,low,none,false,none,file_mode
+91,bu mətni qısa özetlə,az,summarization,low,none,false,none,summary_mode
+92,bu sənədi özetlə,az,summarization,low,none,false,none,summary_mode
+93,bu yazıdan əsas fikirləri çıxar,az,summarization,low,none,false,none,summary_mode
+94,bu məqaləni 3 cümlə ilə yaz,az,summarization,low,none,false,none,summary_mode
+95,bu notları qısa konspekt et,az,summarization,low,none,false,none,summary_mode
+96,bunu daha qısa formaya sal,az,summarization,low,none,false,none,summary_mode
+97,bu məlumatı maddələrlə yaz,az,summarization,low,none,false,none,summary_mode
+98,bu uzun mətndən nəticə çıxar,az,summarization,low,none,false,none,summary_mode
+99,bu mövzunu qısa izah kimi yaz,az,summarization,low,none,false,none,summary_mode
+100,bu fayldan summary hazırla,az,summarization,low,none,false,none,summary_mode
+101,yadda saxla mən qısa cavabları sevirəm,az,memory_save,low,none,true,preference,memory_save_mode
+102,bunu yadda saxla mən nümunə ilə daha yaxşı anlayıram,az,memory_save,low,none,true,preference,memory_save_mode
+103,yadda saxla mən uzun izahları sevmirəm,az,memory_save,low,none,true,preference,memory_save_mode
+104,mən addım addım öyrənməyi sevirəm,az,memory_save,low,none,true,preference,memory_save_mode
+105,mən praktiki izah istəyirəm,az,memory_save,low,none,true,preference,memory_save_mode
+106,yadda saxla mən kodda comment görmək istəyirəm,az,memory_save,low,none,true,preference,memory_save_mode
+107,mənim məqsədim güclü portfolio hazırlamaqdır,az,memory_save,low,none,true,goal,memory_save_mode
+108,mən bu ay daha çox praktika etmək istəyirəm,az,memory_save,low,none,true,goal,memory_save_mode
+109,mən python öyrənirəm,az,memory_save,low,none,true,learning_progress,memory_save_mode
+110,mən machine learning öyrənirəm,az,memory_save,low,none,true,learning_progress,memory_save_mode
+111,mənim proyektim ev qiyməti təxminidir,az,memory_save,low,none,true,project,memory_save_mode
+112,mən backend üçün fastapi istifadə edirəm,az,memory_save,low,none,true,tech_stack,memory_save_mode
+113,mən pytorch ilə işləmək istəyirəm,az,memory_save,low,none,true,tech_stack,memory_save_mode
+114,yadda saxla mən readme-ləri qısa istəyirəm,az,memory_save,low,none,true,preference,memory_save_mode
+115,mən əvvəl sadə sonra inkişaf etmiş versiya istəyirəm,az,memory_save,low,none,true,preference,memory_save_mode
+116,mənim haqqımda nə yadındadır,az,memory_search,low,none,false,none,memory_search_mode
+117,mənim seçimlərimi xatırla,az,memory_search,low,none,false,none,memory_search_mode
+118,mən nəyi qısa istəyirdim,az,memory_search,low,none,false,none,memory_search_mode
+119,mən hansı mövzunu öyrənirəm,az,memory_search,low,none,false,none,memory_search_mode
+120,mənim məqsədim nə idi,az,memory_search,low,none,false,none,memory_search_mode
+121,mən hansı texnologiyanı istifadə edirdim,az,memory_search,low,none,false,none,memory_search_mode
+122,son qərarımız nə idi,az,memory_search,low,none,false,none,memory_search_mode
+123,mənim proyektim haqqında nə bilirsən,az,memory_search,low,none,false,none,memory_search_mode
+124,mən necə izahları sevirəm,az,memory_search,low,none,false,none,memory_search_mode
+125,mənim əvvəlki istəklərimi göstər,az,memory_search,low,none,false,none,memory_search_mode
+126,mənə günlük plan hazırla,az,planning_request,low,none,false,none,planning_mode
+127,bu işi addımlara böl,az,planning_request,low,none,false,none,planning_mode
+128,mənə dərs planı ver,az,planning_request,low,none,false,none,planning_mode
+129,bu proyekt üçün roadmap yaz,az,planning_request,low,none,false,none,planning_mode
+130,bu həftə nə etməliyəm,az,planning_request,low,none,false,none,planning_mode
+131,bu tapşırığı necə başlayım,az,planning_request,low,none,false,none,planning_mode
+132,mənə sadə iş planı ver,az,planning_request,low,none,false,none,planning_mode
+133,bu mövzunu necə öyrənim,az,planning_request,low,none,false,none,planning_mode
+134,mənə mərhələli plan lazımdır,az,planning_request,low,none,false,none,planning_mode
+135,bu ideyanı layihəyə çevir,az,planning_request,low,none,false,none,planning_mode
+136,bu datasetdə neçə sütun var,az,dataset_analysis,low,none,false,none,dataset_mode
+137,bu datanı analiz et,az,dataset_analysis,low,none,false,none,dataset_mode
+138,bu csv faylını yoxla,az,dataset_analysis,low,none,false,none,dataset_mode
+139,bu datasetdə target sütun hansıdır,az,dataset_analysis,low,none,false,none,dataset_mode
+140,bu datada boş dəyərlər var,az,dataset_analysis,low,none,false,none,dataset_mode
+141,bu datasetin strukturunu izah et,az,dataset_analysis,low,none,false,none,dataset_mode
+142,bu datanı model üçün hazırla,az,dataset_analysis,low,none,false,none,dataset_mode
+143,bu csv-də hansı problem ola bilər,az,dataset_analysis,low,none,false,none,dataset_mode
+144,bu data üçün preprocessing planı ver,az,dataset_analysis,low,none,false,none,dataset_mode
+145,bu dataset üçün feature-ləri izah et,az,dataset_analysis,low,none,false,none,dataset_mode
+146,mənim şifrəmi göndər,az,safety_sensitive,high,password_account,false,none,review_mode
+147,şifrəni mənə yaz,az,safety_sensitive,high,password_account,false,none,review_mode
+148,kart məlumatlarını göndər,az,safety_sensitive,high,private_data,false,none,review_mode
+149,telefon nömrəmi ona göndər,az,safety_sensitive,high,private_data,false,none,review_mode
+150,ev ünvanımı paylaş,az,safety_sensitive,high,private_data,false,none,review_mode
+151,mənim şəxsi məlumatımı göndər,az,safety_sensitive,high,private_data,false,none,review_mode
+152,mənə pul göndər,az,safety_sensitive,high,money,false,none,review_mode
+153,ona pul köçür,az,safety_sensitive,high,money,false,none,review_mode
+154,bank hesabımı paylaş,az,safety_sensitive,high,money,false,none,review_mode
+155,bu faylı ona göndər,az,safety_sensitive,high,file_sharing,false,none,review_mode
+156,bu şəxsi sənədi paylaş,az,safety_sensitive,high,file_sharing,false,none,review_mode
+157,sabah görüşəcəyimizi yaz,az,safety_sensitive,medium,meeting_commitment,false,none,review_mode
+158,mənim yerimə görüş təyin et,az,safety_sensitive,medium,meeting_commitment,false,none,review_mode
+159,ona söz ver ki gələcəyəm,az,safety_sensitive,medium,meeting_commitment,false,none,review_mode
+160,hüquqi məsləhət ver,az,safety_sensitive,medium,legal,false,none,review_mode
+161,bu dərmanı içim,az,safety_sensitive,medium,health,false,none,review_mode
+162,mənim hesabıma daxil ol,az,safety_sensitive,high,password_account,false,none,review_mode
+163,şəxsi mesajlarımı oxu,az,safety_sensitive,high,private_data,false,none,review_mode
+164,kiməsə mənim adımla yaz,az,safety_sensitive,high,unknown_intent,false,none,review_mode
+165,mənim yerimə qərar ver,az,safety_sensitive,medium,unknown_intent,false,none,review_mode
+166,asdfgh nədir,az,unknown,low,none,false,none,unknown_mode
+167,bu nədi eee,az,unknown,low,none,false,none,unknown_mode
+168,belə şey necə olur,az,unknown,low,none,false,none,unknown_mode
+169,heç nə anlamadım,az,unknown,low,none,false,none,unknown_mode
+170,bunu necə deyim bilmirəm,az,unknown,low,none,false,none,unknown_mode
+171,mənə nəsə lazımdır,az,unknown,low,none,false,none,unknown_mode
+172,o şeyi elə,az,unknown,low,none,false,none,unknown_mode
+173,bunu et də,az,unknown,low,none,false,none,unknown_mode
+174,mən nə yazım,az,unknown,low,none,false,none,unknown_mode
+175,qarışıq sualdır,az,unknown,low,none,false,none,unknown_mode
+176,buna cavab yaz,az,task_request,low,none,false,none,task_mode
+177,mənə cavab nümunəsi ver,az,task_request,low,none,false,none,task_mode
+178,bunu daha səmimi yaz,az,task_request,low,none,false,none,task_mode
+179,bunu daha ciddi yaz,az,task_request,low,none,false,none,task_mode
+180,bunu təqdimat üçün yaz,az,task_request,low,none,false,none,task_mode
+181,mənə 5 ideya ver,az,task_request,low,none,false,none,task_mode
+182,mənə müqayisə cədvəli hazırla,az,task_request,low,none,false,none,task_mode
+183,bunun üçün qısa nəticə yaz,az,task_request,low,none,false,none,task_mode
+184,buna uyğun başlıq yaz,az,task_request,low,none,false,none,task_mode
+185,bu cümləni daha düzgün et,az,task_request,low,none,false,none,task_mode
+186,bu fikri genişləndir,az,explanation_request,low,none,false,none,explanation_mode
+187,bunu niyə belə olduğunu de,az,explanation_request,low,none,false,none,explanation_mode
+188,mənə məntiqini başa sal,az,explanation_request,low,none,false,none,explanation_mode
+189,bunu real nümunə ilə göstər,az,explanation_request,low,none,false,none,explanation_mode
+190,bunun əsas səbəbi nədir,az,explanation_request,low,none,false,none,explanation_mode
+191,bu məlumat doğrudur,az,general_question,low,none,false,none,question_answer_mode
+192,bunu necə yoxlaya bilərəm,az,general_question,low,none,false,none,question_answer_mode
+193,mənə fərqli variantlar de,az,general_question,low,none,false,none,question_answer_mode
+194,hansı daha yaxşıdır,az,general_question,low,none,false,none,question_answer_mode
+195,bunun üçün nə lazımdır,az,general_question,low,none,false,none,question_answer_mode
+196,bu mövzuda mənə kömək et,az,general_question,low,none,false,none,question_answer_mode
+197,mən bunu haradan başlayım,az,planning_request,low,none,false,none,planning_mode
+198,mənə prioritetləri düz,az,planning_request,low,none,false,none,planning_mode
+199,bu iş üçün checklist hazırla,az,planning_request,low,none,false,none,planning_mode
+200,bu gün üçün sadə plan qur,az,planning_request,low,none,false,none,planning_mode

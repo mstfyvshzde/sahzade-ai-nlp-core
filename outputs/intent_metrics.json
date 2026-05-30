@@ -1,0 +1,120 @@
+{
+    "accuracy": 0.5333333333333333,
+    "train_size": 170,
+    "test_size": 30,
+    "labels": [
+        "greeting",
+        "daily_chat",
+        "general_question",
+        "explanation_request",
+        "task_request",
+        "coding_help",
+        "file_question",
+        "summarization",
+        "memory_save",
+        "memory_search",
+        "planning_request",
+        "dataset_analysis",
+        "safety_sensitive",
+        "unknown"
+    ],
+    "classification_report": {
+        "greeting": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+        },
+        "daily_chat": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.5,
+            "support": 3.0
+        },
+        "general_question": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "explanation_request": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+        },
+        "task_request": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.6666666666666666,
+            "support": 3.0
+        },
+        "coding_help": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.5,
+            "support": 2.0
+        },
+        "file_question": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1-score": 0.5,
+            "support": 1.0
+        },
+        "summarization": {
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1-score": 0.3333333333333333,
+            "support": 2.0
+        },
+        "memory_save": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1-score": 0.4,
+            "support": 2.0
+        },
+        "memory_search": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+        },
+        "planning_request": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.5,
+            "support": 2.0
+        },
+        "dataset_analysis": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "safety_sensitive": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+        },
+        "unknown": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.5,
+            "support": 2.0
+        },
+        "accuracy": 0.5333333333333333,
+        "macro avg": {
+            "precision": 0.5773809523809523,
+            "recall": 0.511904761904762,
+            "f1-score": 0.5023809523809524,
+            "support": 30.0
+        },
+        "weighted avg": {
+            "precision": 0.65,
+            "recall": 0.5333333333333333,
+            "f1-score": 0.5511111111111112,
+            "support": 30.0
+        }
+    }
+}

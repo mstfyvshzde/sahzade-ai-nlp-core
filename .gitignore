@@ -1,0 +1,59 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Xcode
+DerivedData/
+build/
+**/build/
+*.xcuserstate
+*.xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+**/node_modules/
+
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+*.key
+*.pem
+*.p12
+*.mobileprovision
+
+# Logs
+*.log
+
+# ML / model files
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
